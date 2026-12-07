@@ -10,7 +10,7 @@ Project sections sit directly on the page, separated by thin rules. Screenshots 
 
 Use direct, personal copy. App names, platform details and release status must match the existing product sources. Keep coming-soon labels until a verified App Store link is available. App imagery must have descriptive alternative text; links must retain visible keyboard focus. Respect reduced motion. The faint photographic moon sits behind the page with capped scroll parallax; keep its opacity low and disable movement for Reduce Motion.
 
-On small screens, keep each description immediately before its image. At larger sizes CurioStack reverses the visual columns to vary the reading rhythm. All paths remain relative for GitHub Pages project hosting.
+On small screens, keep each description immediately before its image. At larger sizes CurioStack and Kcalculus reverse the visual columns to vary the reading rhythm. All paths remain relative for GitHub Pages project hosting.
 
 ## Reference
 

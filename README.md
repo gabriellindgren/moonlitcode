@@ -1,6 +1,6 @@
 # Moonlit Code
 
-A restrained, night-themed showcase for independent apps: Lapse, CurioStack, and Tenk. Plain HTML, CSS, and JavaScript. No build step, dependencies, analytics, or external fonts.
+A restrained, night-themed showcase for independent apps: Lapse, CurioStack, Tenk, and Kcalculus. Plain HTML, CSS, and JavaScript. No build step, dependencies, analytics, or external fonts.
 
 ## Preview
 
@@ -42,7 +42,7 @@ All asset paths are relative, so the site also supports a GitHub Pages project U
 - `.github/workflows/pages.yml`: deploys only the public website files to GitHub Pages.
 - `.nojekyll`: allows direct static hosting without Jekyll processing.
 
-Lapse links to its existing App Store listing. CurioStack and Tenk link to their individual websites and are labelled “Coming soon”, matching their source websites at creation. When they launch, update those labels and add their App Store links in `index.html`.
+Lapse links to its existing App Store listing. CurioStack, Tenk and Kcalculus link to their individual websites and are labelled “Coming soon”, matching their source websites at creation. When they launch, update those labels and add their App Store links in `index.html`.
 
 The contact address comes from the existing app websites. Edit it in `index.html` if you want different public contact details. The custom domain is configured in GitHub Pages settings.
 

@@ -65,6 +65,10 @@ img { display: block; max-width: 100%; height: auto; }
 .project-curio .project-art { grid-column: 1; grid-row: 1; }
 .project-curio .project-copy { grid-column: 2; grid-row: 1; }
 .project-curio { grid-template-columns: 1.1fr .9fr; }
+.kcalculus-art { background: #262626; display: flex; justify-content: center; align-items: center; }
+.project-kcalculus .project-art { grid-column: 1; grid-row: 1; }
+.project-kcalculus .project-copy { grid-column: 2; grid-row: 1; }
+.project-kcalculus { grid-template-columns: 1.1fr .9fr; }
 .tenk-art { background: #17231d; display: grid; align-content: center; }
 .watch-screens { display: flex; align-items: center; justify-content: center; gap: 20px; padding: 0 27px 35px; }
 
@@ -85,14 +89,15 @@ img { display: block; max-width: 100%; height: auto; }
   .site-header { padding-block: 22px; }
   .brand { font-size: 18px; gap: 6px; }
   .brand img { width: 25px; height: 25px; }
-  .project, .project-curio { grid-template-columns: 1fr; gap: 30px; padding-block: 32px 38px; }
+  .project, .project-curio, .project-kcalculus { grid-template-columns: 1fr; gap: 30px; padding-block: 32px 38px; }
   .project-copy { padding: 0; }
   .project-heading h2 { font-size: 41px; }
   .project-copy > p { max-width: none; }
   .project-facts { margin-top: 21px; }
   .project-links { margin-top: 22px; gap: 15px; }
   .project-art { height: 425px; }
-  .project-curio .project-art, .project-curio .project-copy { grid-column: auto; grid-row: auto; }
+  .project-curio .project-art, .project-curio .project-copy,
+  .project-kcalculus .project-art, .project-kcalculus .project-copy { grid-column: auto; grid-row: auto; }
   .lapse-phones { padding-top: 28px; gap: 12px; }
   .tenk-art { height: 350px; }
   .site-footer { flex-wrap: wrap; gap: 9px 23px; padding-block: 22px; }
@@ -149,17 +154,17 @@ img { display: block; max-width: 100%; height: auto; }
 .phone-device .device-display img { position: absolute; left: 5.1020408163%; top: 2.2%; width: 89.7959183673%; height: 95.6%; max-width: none; }
 .lapse-phones .device { width: calc(50% - 9px); max-width: 172px; }
 .curio-art { display: flex; justify-content: center; align-items: center; }
-.curio-device { width: 204px; }
+.curio-device, .kcalculus-device { width: 204px; }
 .watch-device { aspect-ratio: 560 / 880; width: calc(50% - 10px); max-width: 185px; }
 .watch-device .device-display { mask-image: url('assets/watch-screen-mask.svg'); -webkit-mask-image: url('assets/watch-screen-mask.svg'); }
 .watch-device .device-display img { position: absolute; left: 12.8571428571%; top: 21.8181818182%; width: 74.2857142857%; height: 56.3636363636%; max-width: none; }
 .watch-device + .watch-device { margin-top: 70px; }
 @media (max-width: 1000px) {
-  .curio-device { width: 190px; }
+  .curio-device, .kcalculus-device { width: 190px; }
 }
 @media (max-width: 700px) {
   .lapse-phones .device { max-width: 160px; }
-  .curio-device { width: 190px; }
+  .curio-device, .kcalculus-device { width: 190px; }
   .watch-device { max-width: 160px; }
   .watch-device + .watch-device { margin-top: 52px; }
 }
