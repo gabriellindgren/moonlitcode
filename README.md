@@ -42,7 +42,7 @@ All asset paths are relative, so the site also supports a GitHub Pages project U
 - `.github/workflows/pages.yml`: deploys only the public website files to GitHub Pages.
 - `.nojekyll`: allows direct static hosting without Jekyll processing.
 
-Lapse links to its existing App Store listing. CurioStack, Tenk and Kcalculus link to their individual websites and are labelled “Coming soon”, matching their source websites at creation. When they launch, update those labels and add their App Store links in `index.html`.
+Lapse and Tenk show an App Store badge plus a link to their websites. CurioStack and Kcalculus link to their individual websites and are labelled “Coming soon”. When they launch, replace that label with the App Store badge (copy the Lapse or Tenk markup and change the app ID and `aria-label`) in `index.html`.
 
 The contact address comes from the existing app websites. Edit it in `index.html` if you want different public contact details. The custom domain is configured in GitHub Pages settings.
 
