@@ -42,7 +42,7 @@ All asset paths are relative, so the site also supports a GitHub Pages project U
 - `.github/workflows/pages.yml`: deploys only the public website files to GitHub Pages.
 - `.nojekyll`: allows direct static hosting without Jekyll processing.
 
-Lapse, Tenk and Kcalculus show an App Store badge plus a link to their websites. CurioStack links to its website and is labelled “Coming soon”. The Watchmaker’s Riddle is a browser game, so it shows its link-preview artwork (the game’s `workshop-card.jpg`) without a device frame and a “Play in your browser” button instead of a badge. When it launches, replace that label with the App Store badge (copy the Lapse or Tenk markup and change the app ID and `aria-label`) in `index.html`.
+Lapse, CurioStack, Tenk and Kcalculus show an App Store badge plus a link to their websites. The Watchmaker’s Riddle is a browser game, so it shows its link-preview artwork (the game’s `workshop-card.jpg`) without a device frame and a “Play in your browser” button instead of a badge. To add the badge for a new app, copy the Lapse or Tenk markup in `index.html` and change the app ID and `aria-label`.
 
 The contact address comes from the existing app websites. Edit it in `index.html` if you want different public contact details. The custom domain is configured in GitHub Pages settings.
 
