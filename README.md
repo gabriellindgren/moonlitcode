@@ -54,7 +54,7 @@ The faint moon background uses NASA/JPL’s public-domain Galileo photograph, [P
 
 ## Share image
 
-`assets/share-card.jpg` (1200 × 630) is the picture chat apps and social networks show for a link to the site, set by the `og:image` tags in `index.html`. Without those tags, iMessage picks an image from the page itself and showed an empty iPhone bezel.
+`assets/share-card-2.jpg` (1200 × 630) is the picture chat apps and social networks show for a link to the site, set by the `og:image` tags in `index.html`. Without those tags, iMessage picks an image from the page itself and showed an empty iPhone bezel.
 
 Its source is `tools/share-card.html`. To update it, serve this directory as described under Preview, open http://localhost:8000/tools/share-card.html in a 1200 × 630 viewport at 1x scale, and save a screenshot as a JPEG. Give the new file a new name and update `og:image` to match, because apps cache previews by address.
 
